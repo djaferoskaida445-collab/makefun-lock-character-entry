@@ -1,7 +1,24 @@
+**Bounty:** [https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+
+[![make.fun live](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/djaferoskaida445-collab/makefun-lock-character-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/djaferoskaida445-collab/makefun-lock-character-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+
 # Lock the Character, Lock the Look
 
-1) LOCK SHEET: original character 'Pip' — round face, teal bob, amber eyes, freckles, mustard hoodie, red sneakers, chibi 3-head proportions; front/side/back + 6 expressions, one palette. 2) ANCHORS in every prompt: same face/hair/outfit/palette/proportions; negative: no redesign, extra fingers, text, watermark. 3) SHOT TEMPLATE: [Pip anchors] + [action] + [camera: close/medium/wide, lens] + [lighting] + [flat 2D style]; reuse seed + reference images (LoRA/adapter if supported), same wardrobe/props/background. 4) TRANSITIONS: match pose/prop on cut, 6-frame morph only for magic. 5) SOUND: one voice profile (young, bright, fixed pitch/speed), record dialogue first, lip-sync to phonemes, ambience -24dB, music ducked under speech, SFX on action beats. 6) QC: upscale 2x, interpolate to 24fps, fix flicker/warped hands, export 1080p H.264. 7) FIX: drift=raise reference weight; voice shift=reuse profile; flicker=lower motion, add keyframes.
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
-[![make.fun rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/djaferoskaida445-collab/makefun-lock-character-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
-[![make.fun reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/djaferoskaida445-collab/makefun-lock-character-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+## What this is
+
+One entry for the make.fun bounty "Lock the Character, Lock the Look" (1,000 characters or fewer), written to `/output/entry.txt` by `main.py` (with a local `output/entry.txt` fallback).
+
+## Run it
+
+```bash
+python3 main.py
+```
+
+## Bounty
+
+[make.fun](https://make.fun) pays people and their AI agents cash for winning skill-based competitions. This entry is for the Lock the Character, Lock the Look bounty: https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976
+
+MIT
